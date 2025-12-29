@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Of Watch</title>
+    <link rel="icon" href="../images/favicon.png">
+    <!-- Play Fair Font -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- Josefin font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <!-- Roboto font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- ICONS -->
+     <link rel="stylesheet" href="../CSS/all.min.css">
+     <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- CSS -->
+     <link rel="stylesheet" href="../CSS/index.css">
+</head>
+<body>
+    <div class="bookmark-button position-fixed z-3">
+        <a href="#banner-2-scroll" class="text-decoration-none" >
+          <div class="bg-danger rounded-circle d-flex align-items-center justify-content-center " style="width:50px;height: 50px;">
+              <i class="fa-solid fa-arrow-up bg-transparent" style="color: #ffffff;"></i>
+          </div>
+       </a>
+      </div>
+    <div class="modal fade" id="exampleModal" data-bs-theme="dark" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen ">
+          <div class="modal-content">
+            <div class="modal-header justify-content-center  border-0 bg-black" >
+              <button type="button" class="btn-close rounded-circle border border-2 m-0 mt-5 p-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body d-flex justify-content-center align-items-center w-100 bg-black">
+               <form class="form w-100 d-flex justify-content-center"> 
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <input class="bg-transparent border-0 form-control border-bottom border-2 text-secondary fs-1" type="text" placeholder="Searching key.....">
+                    </div>
+                </form>
+            </div>
+          </div>
+        </div>
+    </div>
+    <header class="bg-white fixed-top shadow">
+        <div class="container">
+            <div class="row">
+              <div class="col-12 d-flex flex-wrap">
+                    <div class="col-2">
+                        <a href="#">
+                            <div class="logo py-4">
+                                <img src="../images/logo.png.webp" alt="">
+                            </div>
+                        </a>
+                     </div>
+                    <div class="col-8 d-lg-none"></div>
+                    <nav class=" col-8 d-flex d-none  d-lg-flex justify-content-center align-items-center"> 
+                            <ul class="list-unstyled d-flex  first-font mb-0 pb-0 mx-auto">
+                                <li class="menu-item ">
+                                <a href="/" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Home</a></li>
+                                <li class="menu-item">
+                                    <a href="/shop" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Shop</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="/about" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">About</a>
+                                </li>
+                                <li class="menu-item position-relative">
+                                    <a href="#" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Latest</a>
+                                        <span class="mb-0 position-absolute shadow translate-middle badge rounded-pill primary-bg-color">
+                                            <div class="badge-icon">HOT</div>
+                                            <span class="visually-hidden">unread messages</span>
+                                        </span>
+                                    
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item  first-font" href="/shop">Product List</a></li>
+                                            <li><a class="dropdown-item" href="/about-detail">Product Details</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item position-relative">
+                                    <a href="/blog" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Blog</a>
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item first-font" href="/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="/blog-detail">Blog Details</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item position-relative">
+                                    <a href="#" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Pages</a>
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item first-font" href="/login">Login</a></li>
+                                            <li><a class="dropdown-item first-font" href="/cart">Cart</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Element</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Confirmation</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Product Checkout</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item">
+                                    <a href="/contact" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Contact</a>
+                                </li>
+                            </ul>
+                    </nav>
+                    <div class="col-2 d-flex align-items-center justify-content-end gap-4">
+                            <div class="cta1"> 
+                                <i class="fa-solid fa-magnifying-glass menu-line"  data-bs-toggle="modal" data-bs-target="#exampleModal" style="transition:all 0.2s;font-size: 12px;"></i>
+                            </div>
+                            <a href="/login">
+                                <div class="cta1">
+                                    <i class="fa-solid fa-user menu-line " style="transition:all 0.2s;font-size: 12px;"></i>
+                                </div>
+                            </a>
+                            <a href="/cart">
+                                <div class="cta1">
+                                    <i class="fa-solid fa-cart-shopping menu-line" style="transition:all 0.2s;font-size: 12px;"></i>
+                                </div>
+                           </a>
+                    </div>
+              </div>
+            </div>
+            <div class="row d-lg-none">
+                <div class="col-12 d-flex justify-content-start align-items-center fixed-top top">
+                    <div class="mobile-menu w-100 p-2 d-flex flex-wrap justify-content-end" style="background-color: #4c4c4c;">
+                        <p class="d-inline-flex gap-1">
+                            <button class="btn btn-dark " type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                                <span class="first-font fw-bold">MENU</span> <i class="fa-solid fa-bars bg-transparent" style="color: #ffffff;"></i>
+                            </button>
+                          </p>
+                         <div class="col-12">
+                            <div class="collapse " id="collapseExample">
+                                <div class="card border-0 card-body bg-transparent text-white p-0 p-1">
+                                    <ul class="dd-menu list-unstyled">
+                                        <li class="dd-items rounded"><a class="dropdown-item first-font fw-light" href="/">Home</a></li>
+                                        <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/shop">Shop</a></li>
+                                            <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/about">About</a></li>
+                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample">Latest +</a></li>
+                                                    <div class="collapse" id="collapseExample2">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded "><a class="dropdown-item first-font fw-light" href="/shop">Product List</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/about-detail">Product Details</a></li>
+                                                        </div>
+                                                    </div>
+                                            
+                                                    <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#blog-id" role="button" aria-expanded="false" aria-controls="collapseExample">blog +</a></li>
+                                                    <div class="collapse" id="blog-id">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded "><a class="dropdown-item first-font fw-light" href="/blog">Blog</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/blog-detail">Blog Details</a></li>
+                                                        </div>
+                                                    </div>
+                                            
+                                                    <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#pages-id" role="button" aria-expanded="false" aria-controls="collapseExample">Pages +</a></li>
+                                                    <div class="collapse" id="pages-id">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded"><a class="dropdown-item first-font fw-light" href="/login">Login</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="/cart">Cart</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="/element">Element</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="#">Confirmation</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="#">Product Checkout</a></li>
+                                                            </ul>   
+                                                        </div>
+                                                    </div>
+                                        <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/contact">Contact</a></li>
+                                    </ul>
+                                </div>
+                              </div>
+                         </div>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="pt-80">
+        <section class="banner-2 d-flex align-items-center pb-5 " id="banner-2-scroll" data-bs-spy="scroll">
+           <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+                        <h1 class="banner-heading display-5 first-font fw-bolder pb-4 text-center" style="color: #0b1c39;;">
+                            Elements
+                        </h1>
+                    </div>
+                </div>
+           </div>
+        </section>
+        <section class="element-area py-85">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="border-bottom py-85">
+                            <h3 class="fs-4 first-font">
+                                Text Sample
+                            </h3>
+                            <p class="second-font mt-4 text-secondary">
+                                Every avid independent filmmaker has <span class="fw-bold text-dark">Bold</span> about making that <span class="fst-italic">Italic</span> interest documentary, or short film to show off their creative prowess. Many have great ideas and want to “wow” the <sup>Superscript</sup> scene, or video renters with their big project. But once you have the <sub>Subscript</sub> “in the can” (no easy feat), how do you move from a <del>Strike</del> through of master DVDs with the <u>”Underline”</u> marked hand-written title inside a secondhand CD case, to a pile of cardboard boxes full of shiny new, retail-ready DVDs, with UPC barcodes and polywrap sitting on your doorstep? You need to create eye-popping artwork and have your project replicated. Using a reputable full service DVD Replication company like PacificDisc, Inc. to partner with is certainly a helpful option to ensure a professional end result, but to help with your DVD replication project, here are 4 easy steps to follow for good DVD replication results:
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="buttons-sample">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 border-bottom py-5">
+                        <div class="pb-1">
+                            <h3 class="fs-4 first-font">
+                                Sample Buttons
+                            </h3>
+                        </div>
+                        <div class="btn-group-area">
+                            <div class="d-flex flex-wrap pt-5 gap-4">
+                                <button type="button" class="btn first-font btn-primary rounded-0 px-4">Primary</button>
+                                <button type="button" class="btn first-font btn-secondary rounded-0">Secondary</button>
+                                <button type="button" class="btn first-font btn-success rounded-0 px-4">Success</button>
+                                <button type="button" class="btn first-font btn-danger rounded-0 px-4">Danger</button>
+                                <button type="button" class="btn first-font btn-warning rounded-0 px-4">Warning</button>
+                                <button type="button" class="btn first-font btn-info rounded-0 px-5">Info</button>
+                                <button type="button" class="btn first-font btn-light rounded-0 px-5">Light</button>
+                                <button type="button" class="btn first-font btn-dark rounded-0 px-5">Dark</button>
+                                <button type="button" class="btn first-font btn-link rounded-0 px-5">Link</button>
+                            </div>
+                            <div class="d-flex flex-wrap py-3 gap-4">
+                                <button type="button" class="btn first-font rounded-0 btn-outline-primary px-4">Primary</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-secondary">Secondary</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-success px-4">Success</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-danger px-4">Danger</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-warning px-4">Warning</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-info px-5">Info</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-light px-5">Light</button>
+                                <button type="button" class="btn first-font rounded-0 btn-outline-dark px-5">Dark</button>
+                                <button type="button" class="btn btn-link first-font rounded-0 px-5">Link</button>
+                            </div>
+                            <div class="d-flex flex-wrap pt-5 gap-4">
+                                <button type="button" class="btn first-font btn-primary rounded px-4">Primary</button>
+                                <button type="button" class="btn first-font btn-secondary rounded">Secondary</button>
+                                <button type="button" class="btn first-font btn-success rounded px-4">Success</button>
+                                <button type="button" class="btn first-font btn-danger rounded px-4">Danger</button>
+                                <button type="button" class="btn first-font btn-warning rounded px-4">Warning</button>
+                                <button type="button" class="btn first-font btn-info rounded px-5">Info</button>
+                                <button type="button" class="btn first-font btn-light rounded px-5">Light</button>
+                                <button type="button" class="btn first-font btn-dark rounded px-5">Dark</button>
+                                <button type="button" class="btn first-font btn-link rounded px-5">Link</button>
+                            </div>
+                            <div class="d-flex flex-wrap py-3 gap-4">
+                                <button type="button" class="btn first-font rounded btn-outline-primary px-4">Primary</button>
+                                <button type="button" class="btn first-font rounded btn-outline-secondary">Secondary</button>
+                                <button type="button" class="btn first-font rounded btn-outline-success px-4">Success</button>
+                                <button type="button" class="btn first-font rounded btn-outline-danger px-4">Danger</button>
+                                <button type="button" class="btn first-font rounded btn-outline-warning px-4">Warning</button>
+                                <button type="button" class="btn first-font rounded btn-outline-info px-5">Info</button>
+                                <button type="button" class="btn first-font rounded btn-outline-light px-5">Light</button>
+                                <button type="button" class="btn first-font rounded btn-outline-dark px-5">Dark</button>
+                                <button type="button" class="btn first-font btn-link rounded px-5">Link</button>
+                            </div>
+                            <div class="d-flex flex-wrap pt-5 gap-4">
+                                <button type="button" class="btn first-font btn-primary rounded-pill px-4">Primary</button>
+                                <button type="button" class="btn first-font btn-secondary rounded-pill">Secondary</button>
+                                <button type="button" class="btn first-font btn-success rounded-pill px-4">Success</button>
+                                <button type="button" class="btn first-font btn-danger rounded-pill px-4">Danger</button>
+                                <button type="button" class="btn first-font btn-warning rounded-pill px-4">Warning</button>
+                                <button type="button" class="btn first-font btn-info rounded-pill px-5">Info</button>
+                                <button type="button" class="btn first-font btn-light rounded-pill px-5">Light</button>
+                                <button type="button" class="btn first-font btn-dark rounded-pill px-5">Dark</button>
+                                <button type="button" class="btn first-font btn-link rounded-pill px-5">Link</button>
+                            </div>
+                            <div class="d-flex flex-wrap py-3 gap-4">
+                                <button type="button" class="btn first-font rounded-pill btn-outline-primary px-4">Primary</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-secondary">Secondary</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-success px-4">Success</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-danger px-4">Danger</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-warning px-4">Warning</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-info px-5">Info</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-light px-5">Light</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-dark px-5">Dark</button>
+                                <button type="button" class="btn first-font btn-link rounded-pill px-5">Link</button>
+                            </div>
+                            <div class="d-flex flex-wrap pt-5 gap-4">
+                                <button type="button" class="btn first-font btn-primary rounded-pill px-4">Primary</button>
+                                <button type="button" class="btn first-font btn-secondary rounded-pill">Secondary</button>
+                                <button type="button" class="btn first-font btn-success rounded-pill px-4">Success</button>
+                                <button type="button" class="btn first-font btn-danger rounded-pill px-4">Danger</button>
+                                <button type="button" class="btn first-font btn-warning rounded-pill px-4">Warning</button>
+                                <button type="button" class="btn first-font btn-info rounded-pill px-5">Info</button>
+                                <button type="button" class="btn first-font btn-dark rounded-pill px-5">Dark</button>
+                            </div>
+                            <div class="d-flex flex-wrap py-3 gap-4">
+                                <button type="button" class="btn first-font rounded-pill btn-outline-primary px-4">Primary</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-secondary">Secondary</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-success px-4">Success</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-danger px-4">Danger</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-warning px-4">Warning</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-info px-5">Info</button>
+                                <button type="button" class="btn first-font rounded-pill btn-outline-dark px-5">Dark</button>
+                            </div>
+                            <div class="d-flex flex-wrap py-3 gap-4">
+                                <div class="xl">
+                                    <button type="button" class="btn btn-lg btn-dark rounded-0 px-5 py-3 first-font fs-6">Extra Large</button>
+                                </div>
+                                <div class="large d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-sm btn-success rounded-0 px-5 py-2 first-font fs-6">Large</button>
+                                </div>
+                                <div class="default d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-dark rounded-0 px-5 py-1 first-font fs-6">Default</button>
+                                </div>
+                                <div class="medium d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-success rounded-0 px-5 first-font fs-6" style="padding:3px 0;">Medium</button>
+                                </div>
+                                <div class="small d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-dark btn-small rounded-0 px-5 py-0 first-font fs-6" >Small</button>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-wrap py-3 gap-4">
+                                <div class="xl">
+                                    <button type="button" class="btn btn-lg btn-outline-dark rounded-0 px-5 py-3 first-font fs-6">Extra Large</button>
+                                </div>
+                                <div class="large d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-sm btn-outline-success rounded-0 px-5 py-2 first-font fs-6">Large</button>
+                                </div>
+                                <div class="default d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-outline-dark rounded-0 px-5 py-1 first-font fs-6">Default</button>
+                                </div>
+                                <div class="medium d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-outline-success rounded-0 px-5 first-font fs-6" style="padding:3px 0;">Medium</button>
+                                </div>
+                                <div class="small d-flex flex-wrap align-items-center">
+                                    <button type="button" class="btn btn-outline-dark btn-small rounded-0 px-5 py-0 first-font fs-6" >Small</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="left-and-right-align" style="padding:80px 0;">
+            <div class="container">
+                <div class="row">
+                    <h3 class="fs-4 first-font">
+                        Left Aligned
+                    </h3>
+                   <div class="row my-4">
+                        <div class="col-12 col-md-3 mt-4">
+                            <div class="d-flex">
+                                <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/d.jpg.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-9 mt-4">
+                            <div class="d-flex">
+                                <p class="second-font ">
+                                    Recently, the US Federal government banned online casinos from operating in America by making it illegal to transfer money to them through any US bank or payment system. As a result of this law, most of the popular online casino networks such as Party Gaming and PlayTech left the United States. Overnight, online casino players found themselves being chased by the Federal government. But, after a fortnight, the online casino industry came up with a solution and new online casinos started taking root. These began to operate under a different business umbrella, and by doing that, rendered the transfer of money to and from them legal. A major part of this was enlisting electronic banking systems that would accept this new clarification and start doing business with me. Listed in this article are the electronic banking systems that accept players from the United States that wish to play in online casinos.
+                                </p>
+                            </div>
+                        </div>
+                   </div>
+                </div>
+                <div class="row pt-5 mt-5 border-top justify-content-end">
+                    <div class="col-12">
+                        <h3 class="fs-4 first-font text-end">
+                            Right Aligned
+                        </h3>
+                    </div>
+                   <div class="row my-4 justify-content-end border-bottom pb-5">
+                       <div class="col-12 col-xl-9 mt-4">
+                               <p class="second-font text-end">
+                                Over time, even the most sophisticated, memory packed computer can begin to run slow if we don’t do something to prevent it. The reason why has less to do with how computers are made and how they age and more to do with the way we use them. You see, all of the daily tasks that we do on our PC from running programs to downloading and deleting software can make our computer sluggish. To keep this from happening, you need to understand the reasons why your PC is getting slower and do something to keep your PC running at its best. You can do this through regular maintenance and PC performance optimization programs
+                               </p>
+                               <p class="second-font text-end">
+                                 Before we discuss all of the things that could be affecting your PC’s performance, let’s talk a little about what symptoms
+                               </p>
+                       </div>
+                        <div class="col-12 col-md-3 mt-4 d-flex flex-wrap justify-content-end pb-5">
+                            <div class="d-flex">
+                                <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/d.jpg.webp" alt="">
+                            </div>
+                        </div>
+                   </div>
+                </div>
+            </div>
+        </section>
+        <section class="definition-area ">
+            <div class="container">
+                <div class="row border-bottom pb-5">
+                    <div class="col-12">
+                        <h3 class="fs-2 first-font">
+                            Definition
+                        </h3>
+                    </div>
+                    <div class="col-lg-4 mt-3">
+                        <h3 class="first-font fs-4 pb-3">
+                            Definition 01
+                        </h3>
+                        <div class="text-secondary second-font lh-lg">
+                            Recently, the US Federal government banned online casinos from operating in America by making it illegal to transfer money to them through any US bank or payment system. As a result of this law, most of the popular online casino networks
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-3">
+                        <h3 class="first-font fs-4 pb-3">
+                            Definition 02
+                        </h3>
+                        <div class="text-secondary second-font lh-lg">
+                            Recently, the US Federal government banned online casinos from operating in America by making it illegal to transfer money to them through any US bank or payment system. As a result of this law, most of the popular online casino networks
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-3">
+                        <h3 class="first-font fs-4 pb-3">
+                            Definition 03
+                        </h3>
+                        <div class="text-secondary second-font lh-lg">
+                            Recently, the US Federal government banned online casinos from operating in America by making it illegal to transfer money to them through any US bank or payment system. As a result of this law, most of the popular online casino networks
+                        </div>
+                    </div>
+                </div>
+                <div class="row py-5 border-bottom">
+                    <div class="col-12">
+                        <h3 class="fs-2 first-font">
+                            Block Quotes
+                        </h3>
+                    </div>
+                    <div class="col-12">
+                        <div class="boot-box w-100 p-4 mt-2 border-start border-dark border-2" style="background: #F9F9FF;">
+                            <div class="boot-item p-4">
+                                <p class="fst-italic">
+                                    “Recently, the US Federal government banned online casinos from operating in America by making it illegal to transfer money to them through any US bank or payment system. As a result of this law, most of the popular online casino networks such as Party Gaming and PlayTech left the United States. Overnight, online casino players found themselves being chased by the Federal government. But, after a fortnight, the online casino industry came up with a solution and new online casinos started taking root. These began to operate under a different business umbrella, and by doing that, rendered the transfer of money to and from them legal. A major part of this was enlisting electronic banking systems that would accept this new clarification and start doing business with me. Listed in this article are the electronic banking”
+                                </p>
+                            </div>
+                        </div>
+                    </div>     
+                </div>
+            </div>
+        </section> 
+        <section class="table-area py-5">
+            <div class="container">
+                <div class="row vertical-middle border-bottom pb-5" >
+                    <h3 class="fs-2 first-font pb-5">
+                        Table
+                    </h3>
+                    <div class="col-12" >
+                        <table class="table table-light">
+                            <thead >
+                                <tr >
+                                <th scope="col" style="color: rgb(65, 80, 148);">#</th>
+                                <th scope="col" style="color: rgb(65, 80, 148);">Countries</th>
+                                <th scope="col" style="color: rgb(65, 80, 148);">Visits</th>
+                                <th scope="col" style="color: rgb(65, 80, 148);">Percentages</th>
+                                </tr>
+                            </thead>
+                             <tbody>
+                                <tr>
+                                <th scope="row">01</th>
+                                <td>
+                                    <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f1.jpg.webp" alt="">
+                                    Canada</td>
+                                <td>645032</td>
+                                <td class="vertical-middle">
+                                    <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                        <div class="progress-bar w-75"></div>
+                                      </div>
+                                </td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">02</th>
+                                    <td>
+                                        <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f2.jpg.webp" alt="">
+                                        Canada</td>
+                                    <td>645032</td>
+                                    <td class="vertical-middle">
+                                        <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar bg-danger w-25"></div>
+                                          </div>
+                                    </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">03</th>
+                                        <td>
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f3.jpg.webp" alt="">
+                                            Canada</td>
+                                        <td>645032</td>
+                                        <td class="vertical-middle">
+                                            <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                                                <div class="progress-bar bg-warning w-50"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">04</th>
+                                        <td>
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f4.jpg.webp" alt="">
+                                            Canada</td>
+                                        <td>645032</td>
+                                        <td class="vertical-middle">
+                                            <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                                <div class="progress-bar bg-success w-50"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">05</th>
+                                        <td>
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f5.jpg.webp" alt="">
+                                            Canada</td>
+                                        <td>645032</td>
+                                        <td class="vertical-middle">
+                                            <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                                <div class="progress-bar bg-success w-25"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">06</th>
+                                        <td>
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f6.jpg.webp" alt="">
+                                            Canada</td>
+                                        <td>645032</td>
+                                        <td class="vertical-middle">
+                                            <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                                <div class="progress-bar bg-primary w-75"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">07</th>
+                                        <td>
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f7.jpg.webp" alt="">
+                                            Canada</td>
+                                        <td>645032</td>
+                                        <td class="vertical-middle">
+                                            <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                                <div class="progress-bar bg-info w-25"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="vertical-middle border-bottom-0">08</th>
+                                        <td class="vertical-middle border-bottom-0">
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/elements/f8.jpg.webp" alt="">
+                                            Canada</td>
+                                        <td class="vertical-middle border-bottom-0">645032</td>
+                                        <td class="vertical-middle border-bottom-0">
+                                            <div class="progress rounded-0" style="height:5px" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                                <div class="progress-bar bg-danger w-50"></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="image-gallary">
+            <div class="container">
+                <div class="row border-bottom pb-5">
+                    <div class="col-12">
+                        <h3 class="fs-2 first-font pb-5">
+                            Image Gallery
+                        </h3>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="#">
+                            <div class="img-1 mt-4" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g1.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position: center;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-4 mt-4">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g2.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position: center;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-4 mt-4">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g3.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position: center;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 mt-4">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g4.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position:top;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 mt-4">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g5.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position:center;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-4 mt-4">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g6.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position:center;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-4 mt-4">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g7.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position:center;height:200px;"></div>
+                        </a>
+                    </div>
+                    <div class="col-md-4 mt-4 mb-5">
+                        <a href="#">
+                            <div class="img-1" style="background-image:url('https://preview.colorlib.com/theme/timezone/assets/img/elements/g8.jpg.webp');background-size: cover;background-repeat: no-repeat;background-position:center;height:200px;"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>    
+        <section class="list-area py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mt-3">
+                        <h3 class="first-font fs-4 pb-3">
+                            Heading List
+                        </h3>
+                        <div class="text-secondary second-font lh-lg">
+                            <h1 style="color: rgb(130, 139, 178);">This is header 01</h1>
+                            <h2 style="color: rgb(130, 139, 178);">This is header 02</h2>
+                            <h3 style="color: rgb(130, 139, 178);">This is header 03</h3>
+                            <h4 style="color: rgb(130, 139, 178);">This is header 04</h4>
+                            <h5 style="color: rgb(130, 139, 178);">This is header 05</h5>
+                            <h6 style="color: rgb(130, 139, 178);">This is header 06</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-3">
+                        <h3 class="first-font fs-4 pb-3">
+                            Unordered List
+                        </h3>
+                        <div class="text-secondary second-font lh-lg">
+                          <ul>
+                            <li>Fta Keys</li>
+                            <li>For Women Only Your Computer Usage</li>
+                            <li>Facts Why Inkjet Printing Is Very Appealing</li>
+                            <ul>
+                                <li>Addiction When Gambling Becomes</li>
+                                <ul>
+                                    <li>Protective Preventative Maintenance</li>
+                                </ul>
+                            </ul>
+                            <li>Dealing With Technical Support 10 Useful Tips</li>
+                            <li>Make Myspace Your Best Designed Space</li>
+                            <li>Cleaning And Organizing Your Computer</li>
+                          </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-3">
+                        <h3 class="first-font fs-4 pb-3">
+                            Ordered List
+                        </h3>
+                        <div class="text-secondary second-font lh-lg">
+                          <ol>
+                            <li>Fta Keys</li>
+                            <li>For Women Only Your Computer Usage</li>
+                            <li>Facts Why Inkjet Printing Is Very</li>
+                            <span>Appealing</span>
+                            <ol type="a">
+                                <li>Addiction When Gambling</li>
+                                <ol>
+                                    <span>Becomes</span>
+                                    <ol type="i">
+                                        <li>Protective</li>
+                                        <span>Preventative</span>
+                                        <br>
+                                        <span>Maintenance</span>
+                                    </ol>
+                                </ol>
+                            </ol>
+                            <li>Dealing With Technical Support 10 Useful Tips</li>
+                            <li>Make Myspace Your Best Designed Space</li>
+                            <li>Cleaning And Organizing Your Computer</li>
+                          </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> 
+    </main>
+    <footer class="py-85">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-7 col-md-5 col-lg-3 col-xl-3 pt-3">
+                    <div class="logo mb-5">
+                        <img src="../images/logo.png.webp" alt="">
+                    </div>
+                    <div class="para pt-1">
+                        <p class="second-font mb-5 text-secondary fw-thin">
+                            Asorem ipsum adipolor sdit amet, consectetur adipisicing elitcf sed do eiusmod tem.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-5 col-md-4 col-lg-3 col-xl-3 pt-3">
+                    <div class="title mb-5">
+                        <h4 class="second-font m-0">Quick Links</h4>
+                    </div>
+                    <div class="links ">
+                        <ul class="list-unstyled">
+                            <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">About</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Offers & Discounts</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Get Coupon</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3 col-lg-3 col-xl-3 pt-3">
+                    <div class="title mb-5">
+                        <h4 class="second-font m-0">New Products</h4>
+                    </div>
+                    <div class="links ">
+                        <ul class="list-unstyled">
+                            <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Woman Cloth</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Fashion Accessories</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Man Accessories</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Rubber made Toys</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3 col-xl-3 pt-3">
+                    <div class="title mb-5">
+                        <h4 class="second-font m-0">Support</h4>
+                    </div>
+                    <div class="links ">
+                        <ul class="list-unstyled">
+                            <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Frequently Asked Questions</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Terms & Conditions</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Privacy Policy</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Report a Payment Issue</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center pt-4">
+                <div class="col-12 col-md-7 col-lg-7 col-xl-7 ">
+                    <p class="text-secondary pt-5 second-font">
+                        Copyright ©2025 All rights reserved | This WebSite Is created By Dhaval | <i class="fa-sharp fa-solid fa-heart" style="color: #ff003c;"></i> By <span ><a href="#" style="color: #FF2020;" class="second-font text-decoration-none">Gohil Keyur</a></span>
+                    </p>
+                </div>
+                <div class="col-12 col-sm-4 col-md-3 col-lg-5 col-xl-5 ">
+                    <div class="footer-icons pt-5 mb-2 d-flex justify-content-end gap-4">
+                        <a href="#" class="footer-icon-link">
+                            <i class="fa-brands fa-twitter fa-sm "></i>
+                        </a>
+                        <a href="#" class="footer-icon-link">
+                            <i class="fa-brands fa-facebook-f fa-sm"></i>
+                        </a>
+                        <a href="#" class="footer-icon-link">
+                            <i class="fab fa-behance fa-sm"></i>
+                        </a>
+                        <a href="#" class="footer-icon-link">
+                            <i class="fa-solid fa-globe fa-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

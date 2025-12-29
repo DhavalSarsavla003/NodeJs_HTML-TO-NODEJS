@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time-zone home</title>
+    <!-- LOGO -->
+     <link rel="icon" href="./images/favicon.png">
+    <!-- Josefin font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <!-- Roboto font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- ICONS -->
+     <link rel="stylesheet" href="./css/all.min.css">
+     <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- CSS -->
+
+     <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <div class="bookmark-button position-fixed z-3">
+      <a href="#banner-op" class="text-decoration-none">
+        <div class="bg-danger rounded-circle d-flex align-items-center justify-content-center " style="width:50px;height: 50px;">
+            <i class="fa-solid fa-arrow-up bg-transparent" style="color: #ffffff;"></i>
+        </div>
+     </a>
+    </div>
+    
+    <div class="modal fade" id="exampleModal" data-bs-theme="dark" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen ">
+          <div class="modal-content">
+            <div class="modal-header justify-content-center  border-0 bg-black" >
+              <button type="button" class="btn-close rounded-circle border border-2 m-0 mt-5 p-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body d-flex justify-content-center align-items-center w-100 bg-black">
+               <form class="form w-100 d-flex justify-content-center"> 
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <input class="bg-transparent border-0 form-control border-bottom border-2 text-secondary fs-1" type="text" placeholder="Searching key.....">
+                        </div>
+                </form>
+            </div>
+          </div>
+        </div>
+    </div>
+    <!-- HEADER START -->
+    <header class="bg-white fixed-top shadow">
+        <div class="container">
+            <div class="row">
+              <div class="col-12 d-flex flex-wrap">
+                    <div class="col-2">
+                        <a href="#">
+                            <div class="logo py-4">
+                                <img src="./images/logo.png.webp" alt="watch">
+                            </div>
+                        </a>
+                     </div>
+                    <div class="col-8 d-lg-none"></div>
+                    <nav class=" col-8 d-flex d-none  d-lg-flex justify-content-center align-items-center"> 
+                            <ul class="list-unstyled d-flex  first-font mb-0 pb-0 mx-auto">
+                                <li class="menu-item ">
+                                <a href="/" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Home</a></li>
+                                <li class="menu-item">
+                                    <a href="/shop" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Shop</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="/about" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">About</a>
+                                </li>
+                                <li class="menu-item position-relative">
+                                    <a href="#" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Latest</a>
+                                        <span class="mb-0 position-absolute shadow translate-middle badge rounded-pill primary-bg-color">
+                                            <div class="badge-icon">HOT</div>
+                                            <span class="visually-hidden">unread messages</span>
+                                        </span>
+                                    
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item  first-font" href="/shop">Product List</a></li>
+                                            <li><a class="dropdown-item" href="/about-detail">Product Details</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item position-relative">
+                                    <a href="/blog" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Blog</a>
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item first-font" href="/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="/blog-detail">Blog Details</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item position-relative">
+                                    <a href="#" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Pages</a>
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item first-font" href="/login">Login</a></li>
+                                            <li><a class="dropdown-item first-font" href="/cart">Cart</a></li>
+                                            <li><a class="dropdown-item first-font" href="/element">Element</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Confirmation</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Product Checkout</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item">
+                                    <a href="/contact" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Contact</a>
+                                </li>
+                            </ul>
+                    </nav>
+                    <div class="col-2 d-flex align-items-center justify-content-end gap-4">
+                            <div class="cta1"> 
+                                <i class="fa-solid fa-magnifying-glass menu-line" data-bs-toggle="modal" data-bs-target="#exampleModal" style="transition:all 0.2s;font-size: 12px;"></i>
+                            </div>
+                            <a href="/login">
+                                <div class="cta1">
+                                    <i class="fa-solid fa-user menu-line " style="transition:all 0.2s;font-size: 12px;"></i>
+                                </div>
+                            </a>
+                           <a href="/cart">
+                                <div class="cta1">
+                                    <i class="fa-solid fa-cart-shopping menu-line" style="transition:all 0.2s;font-size: 12px;"></i>
+                                </div>
+                           </a>
+                    </div>
+              </div>
+            </div>
+            <div class="row d-lg-none">
+                <div class="col-12 d-flex justify-content-start align-items-center fixed-top top">
+                    <div class="mobile-menu w-100 p-2 d-flex flex-wrap justify-content-end" style="background-color: #4c4c4c;">
+                        <p class="d-inline-flex gap-1">
+                            <button class="btn btn-dark " type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                                <span class="first-font fw-bold">MENU</span> <i class="fa-solid fa-bars bg-transparent" style="color: #ffffff;"></i>
+                            </button>
+                          </p>
+                         <div class="col-12">
+                            <div class="collapse " id="collapseExample">
+                                <div class="card border-0 card-body bg-transparent text-white p-0 p-1">
+                                    <ul class="dd-menu list-unstyled">
+                                        <li class="dd-items rounded"><a class="dropdown-item first-font fw-light" href="/">Home</a></li>
+                                        <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/shop">Shop</a></li>
+                                            <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/about">About</a></li>
+                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample">Latest +</a></li>
+                                                    <div class="collapse" id="collapseExample2">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded "><a class="dropdown-item first-font fw-light" href="/shop">Product List</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/about-detail">Product Details</a></li>
+                                                        </div>
+                                                    </div>
+                                            
+                                                    <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#blog-id" role="button" aria-expanded="false" aria-controls="collapseExample">blog +</a></li>
+                                                    <div class="collapse" id="blog-id">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded "><a class="dropdown-item first-font fw-light" href="/blog">Blog</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/blog-detail">Blog Details</a></li>
+                                                        </div>
+                                                    </div>
+                                            
+                                                    <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#pages-id" role="button" aria-expanded="false" aria-controls="collapseExample">Pages +</a></li>
+                                                    <div class="collapse" id="pages-id">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded"><a class="dropdown-item first-font fw-light" href="/login">Login</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="/cart">Cart</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="/element">Element</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="#">Confirmation</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="#">Product Checkout</a></li>
+                                                            </ul>   
+                                                        </div>
+                                                    </div>
+                                        <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/contact">Contact</a></li>
+                                    </ul>
+                                </div>
+                              </div>
+                         </div>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER END -->
+
+    <!-- MAIN AREA START -->
+    <main class="pt-80">
+        <section class="banner py-80" id="banner-op" data-bs-spy="scroll">
+            <div class="container">
+                <div class="row">
+                    <div class="col-1 d-none d-xl-block "></div>
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-6 d-flex flex-wrap align-items-center">
+                       <div class="col-12 d-flex flex-wrap">
+                            <h1 class="banner-heading display-5 first-font fw-bolder pb-4" style="color: #0b1c39;;">
+                                    Select Your New Perfect Style
+                            </h1>
+                            <p class="second-font text-dark">
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat is aute irure.
+                            </p>
+                            <button class="button mt-5 ">
+                               <a href="#" class="button-content first-font text-uppercase fw-medium text-decoration-none text-white">Show Now</a>
+                            </button>
+  
+                       </div>
+                    </div>
+                    <div class="col-sm-1 d-xl-none"></div>
+                    <div class="col-5 d-none d-sm-flex img d-flex justify-content-center" >
+                        <img src="./images/watch.png" alt="watch-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="arrivals">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 pb-5">
+                        <h3 class="first-font fw-bold display-5">New Arrivals</h3>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-4 d-flex flex-wrap justify-content-center text-center pt-3">
+                        <div class="overflow-hidden arrival w-100" >
+                            <img class="w-100" src="./images/new_product1.png.webp" alt="">
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font" style="color:#FF2020;">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-4 d-flex flex-wrap justify-content-center text-center pt-3">
+                        <div class="overflow-hidden arrival w-100">
+                            <img class="w-100" src="./images/new_product2.webp" alt="">
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font" style="color:#FF2020;">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-4 d-flex flex-wrap justify-content-center text-center pt-3">
+                        <div class="overflow-hidden arrival w-100">
+                            <img class="w-100" src="./images/new_product3.webp" alt="">
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font" style="color:#FF2020;">$ 45,743</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="gallary">
+          <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-6 mt-4">
+                    <div class="frame">
+                        <img class="w-100" style="transition: all 0.5s ease-out;" src="./images/gallery1.png.webp" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 mt-4">
+                    <div class="frame">
+                        <img class="w-100" style="transition: all 0.5s ease-out;" src="./images/gallery2.png.webp" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-lg-4 col-xl-3 mt-4">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 col-lg-12">
+                            <div class="frame-2">
+                                <img class="w-100" style="transition: all 0.5s ease-out;" src="./images/gallery3.png.webp" alt="">
+                            </div>
+                        </div>
+                        <div class="col-12 pt-24 col-sm-6 col-lg-12">
+                            <div class="frame-2">
+                                <img class="w-100" style="transition: all 0.5s ease-out;" src="./images/gallery4.png.webp" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </section>
+        <section class="popular-items "> 
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 d-flex justify-content-center">
+                        <h3 class="first-font fw-bold display-5">Popular Items</h3>
+                    </div>
+                    <div class="col-6 d-flex ">
+                        <p class="second-font text-secondary text-center">
+                            Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.
+                        </p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-4 popular-item d-flex flex-wrap justify-content-center text-center mt-5">
+                        <div class="overflow-hidden position-relative  w-100" >
+                            <img class="w-100 border-bottom border-4 border-danger" src="./images/watch1.webp" alt="">
+                            <div class="img-caption py-4 w-100 primary-bg-color left-0 bottom-0">
+                                <span class="first-font text-center text-white">Add To Cart</span>
+                            </div>
+                            <div class="fav-item position-absolute">
+                                <i class="bi bi-heart text-dark fs-2"></i>
+                            </div>
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-4 popular-item d-flex flex-wrap justify-content-center text-center mt-5">
+                        <div class="overflow-hidden position-relative  w-100" >
+                            <img class="w-100 border-bottom border-4 border-danger" src="./images/watch2.webp" alt="">
+                            <div class="img-caption py-4 w-100 primary-bg-color left-0 bottom-0">
+                                <span class="first-font text-center text-white">Add To Cart</span>
+                            </div>
+                            <div class="fav-item position-absolute">
+                                <i class="bi bi-heart text-dark fs-2"></i>
+                            </div>
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-4 popular-item d-flex flex-wrap justify-content-center text-center mt-5">
+                        <div class="overflow-hidden position-relative  w-100" >
+                            <img class="w-100 border-bottom border-4 border-danger" src="./images/watch3.webp" alt="">
+                            <div class="img-caption py-4 w-100 primary-bg-color left-0 bottom-0">
+                                <span class="first-font text-center text-white">Add To Cart</span>
+                            </div>
+                            <div class="fav-item position-absolute">
+                                <i class="bi bi-heart text-dark fs-2"></i>
+                            </div>
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-4 popular-item d-flex flex-wrap justify-content-center text-center mt-5">
+                        <div class="overflow-hidden position-relative  w-100" >
+                            <img class="w-100 border-bottom border-4 border-danger" src="./images/watch4.webp" alt="">
+                            <div class="img-caption py-4 w-100 primary-bg-color left-0 bottom-0">
+                                <span class="first-font text-center text-white">Add To Cart</span>
+                            </div>
+                            <div class="fav-item position-absolute">
+                                <i class="bi bi-heart text-dark fs-2"></i>
+                            </div>
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-4 popular-item d-flex flex-wrap justify-content-center text-center mt-5">
+                        <div class="overflow-hidden position-relative  w-100" >
+                            <img class="w-100 border-bottom border-4 border-danger" src="./images/watch5.webp" alt="">
+                            <div class="img-caption py-4 w-100 primary-bg-color left-0 bottom-0">
+                                <span class="first-font text-center text-white">Add To Cart</span>
+                            </div>
+                            <div class="fav-item position-absolute">
+                                <i class="bi bi-heart text-dark fs-2"></i>
+                            </div>
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font">$ 45,743</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-6 col-xl-4 popular-item d-flex flex-wrap justify-content-center text-center mt-5">
+                        <div class="overflow-hidden position-relative  w-100" >
+                            <img class="w-100 border-bottom border-4 border-danger" src="./images/watch6.webp" alt="">
+                            <div class="img-caption py-4 w-100 primary-bg-color left-0 bottom-0">
+                                <span class="first-font text-center text-white">Add To Cart</span>
+                            </div>
+                            <div class="fav-item position-absolute">
+                                <i class="bi bi-heart text-dark fs-2"></i>
+                            </div>
+                        </div>
+                        <div class="caption">
+                                <h3 class="first-font fw-bold fs-4 pt-5">
+                                    <a href="#" style="text-decoration: none;color:black;"> Thermo Ball Etip Gloves</a>
+                                </h3>
+                            <span class="first-font">$ 45,743</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 d-flex justify-content-center pt-5">
+                        <button class="button mt-5 ">
+                            <a href="#" class="button-content first-font fw-medium text-uppercase text-decoration-none text-white">View More Products</a>
+                         </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="video-section py-85">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12 px-0">
+                        <div class="video-img w-100" style="background-image: url('./images/video-img.webp');height:700px;background-position: center;background-repeat: no-repeat; background-size: cover;">
+                            <div class="video-overlays d-flex align-items-center position-relative" style="transition: all ease-in-out 0.4s;">
+                                <div class="col-12 d-flex justify-content-center">
+                                    <a href="#"  class="text-decoration-none">
+                                        <div class="play-button rounded-circle border-white border d-flex justify-content-center align-items-center" style="height:85px;width:85px;" >
+                                            <i class="fa-solid fa-play fa-2xl"></i>
+                                        </div>
+                                    </a>  
+                                </div>
+                                <div class="col-8 col-md-6 col-xl-4  position-absolute bottom-0 left-0">
+                                    <div class="primary-bg-color w-100 py-5 px-5 d-flex flex-wrap">
+                                            <div class="col-10 d-flex justify-content-start align-items-center">
+                                                <span class="first-font text-white fw-bolder">NEXT VIDEO</span> 
+                                            </div>
+                                            <div class="col-2 d-flex justify-content-end align-items-center">
+                                               <a href="#"> <i class="fa-solid fa-arrow-right fa-2xl" style="color: #ffffff;"></i></a>
+                                            </div>
+                                    </div>
+                                </div>  
+                            </div>
+                        </div>  
+                    </div>
+               </div>
+            </div>
+        </section>
+        <section class="watch-choose-area">
+            <div class="container">
+                <div class="row justify-content-center align-items-center">
+                    <div class="card border-0 mb-3">
+                        <div class="row g-0 justify-content-between">
+                            <div class="col-12 col-sm-12 col-md-7 col-lg-6 d-flex flex-wrap align-items-center">
+                            <div class="card-body">
+                                <h5 class="card-title first-font fw-bold display-4">Watch of Choice</h5>
+                                <p class="card-text mt-4 text-secondary">Enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+                                <button class="button mt-4 ">
+                                <a href="#" class="button-content first-font text-uppercase fw-medium text-decoration-none text-white">show watches</a>
+                                </button>
+                            </div>
+                            </div>
+                            <div class="col-12 col-sm-12 col-md-5 col-lg-5">
+                            <img src="./images/big-watch1.webp" class="img-fluid rounded-start" alt="...">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-center align-items-center mt-5">
+                    <div class="card border-0 mb-3">
+                        <div class="row g-0 justify-content-between">
+                            <div class="col-12 col-sm-12 col-md-5 col-lg-5">
+                                <img src="./images/big-watch2.webp" class="img-fluid rounded-start" alt="...">
+                                </div>
+                            <div class="col-12 col-sm-12 col-md-7 col-lg-6 d-flex flex-wrap align-items-center">
+                            <div class="card-body">
+                                <h5 class="card-title first-font fw-bold display-4 ">Watch of Choice</h5>
+                                <p class="card-text mt-4 text-secondary">Enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+                                <button class="button mt-4 ">
+                                <a href="#" class="button-content first-font text-uppercase fw-medium text-decoration-none text-white">show watches</a>
+                                </button>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        <section class="shop-area py-85">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex flex-wrap justify-content-center">
+                        <div class="method bg-danger d-flex flex-wrap">
+                            <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                                <div class="card bg-transparent border-0 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0">
+                                      <div class="col-md-12 ">
+                                        <div class="icon-of-method px-5 pt-4 pb-2">
+                                            <i class="bi bi-box-seam bg-transparent text-white" style="font-size: 40px;"></i>
+                                        </div>
+                                      </div>
+                                      <div class="col-md-12">
+                                        <div class="card-body p-0 px-5 py-2">
+                                          <h5 class="card-title text-white second-font fw-bold">Free Shipping Method</h5>
+                                          <p class="card-text second-font" style="color: #d3d1d1;">aorem ixpsacdolor sit ameasecur adipisicing elitsf edasd.</p>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                            </div>
+                            <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                                <div class="card bg-transparent border-0 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0">
+                                      <div class="col-md-12 ">
+                                        <div class="icon-of-method px-5 pt-4 pb-2">
+                                            <i class="bi bi-unlock bg-transparent text-white" style="font-size: 40px;"></i>
+                                        </div>
+                                      </div>
+                                      <div class="col-md-12">
+                                        <div class="card-body p-0 px-5 py-2">
+                                          <h5 class="card-title text-white second-font fw-bold">Secure Payment System</h5>
+                                          <p class="card-text second-font" style="color: #d3d1d1;">aorem ixpsacdolor sit ameasecur adipisicing elitsf edasd.</p>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                            </div>
+                            <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                                <div class="card bg-transparent border-0 mb-3" style="max-width: 540px;">
+                                    <div class="row g-0">
+                                      <div class="col-md-12 ">
+                                        <div class="icon-of-method px-5   pt-4">
+                                            <i class="bi bi-arrow-repeat bg-transparent text-white" style="font-size: 40px;"></i>
+                                        </div>
+                                      </div>
+                                      <div class="col-md-12">
+                                        <div class="card-body p-0 px-5 py-2">
+                                          <h5 class="card-title text-white second-font fw-bold">Secure Payment System</h5>
+                                          <p class="card-text second-font" style="color: #d3d1d1;">aorem ixpsacdolor sit ameasecur adipisicing elitsf edasd.</p>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                            </div>
+                        </div>  
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="py-85">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-7 col-md-5 col-lg-3 col-xl-3 pt-3">
+                    <div class="logo mb-5">
+                        <img src="./images/logo.png.webp" alt="">
+                    </div>
+                    <div class="para pt-1">
+                        <p class="second-font mb-5 text-secondary fw-thin">
+                            Asorem ipsum adipolor sdit amet, consectetur adipisicing elitcf sed do eiusmod tem.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-5 col-md-4 col-lg-3 col-xl-3 pt-3">
+                    <div class="title mb-5">
+                        <h4 class="second-font m-0">Quick Links</h4>
+                    </div>
+                    <div class="links ">
+                        <ul class="list-unstyled">
+                            <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">About</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Offers & Discounts</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Get Coupon</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3 col-lg-3 col-xl-3 pt-3">
+                    <div class="title mb-5">
+                        <h4 class="second-font m-0">New Products</h4>
+                    </div>
+                    <div class="links ">
+                        <ul class="list-unstyled">
+                            <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Woman Cloth</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Fashion Accessories</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Man Accessories</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Rubber made Toys</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3 col-xl-3 pt-3">
+                    <div class="title mb-5">
+                        <h4 class="second-font m-0">Support</h4>
+                    </div>
+                    <div class="links ">
+                        <ul class="list-unstyled">
+                            <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Frequently Asked Questions</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Terms & Conditions</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Privacy Policy</a></li>
+                            <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Report a Payment Issue</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center pt-4">
+                <div class="col-12 col-md-7 col-lg-7 col-xl-7 ">
+                    <p class="text-secondary pt-5 second-font">
+                        Copyright ©2025 All rights reserved | This WebSite Is created By Dhaval | <i class="fa-sharp fa-solid fa-heart" style="color: #ff003c;"></i> By <span ><a href="#" style="color: #FF2020;" class="second-font text-decoration-none">Gohil Keyur</a></span>
+                    </p>
+                </div>
+                <div class="col-12 col-sm-4 col-md-3 col-lg-5 col-xl-5 ">
+                    <div class="footer-icons pt-5 mb-2 d-flex justify-content-end gap-4">
+                        <a href="#" class="footer-icon-link">
+                            <i class="fa-brands fa-twitter fa-sm "></i>
+                        </a>
+                        <a href="#" class="footer-icon-link">
+                            <i class="fa-brands fa-facebook-f fa-sm"></i>
+                        </a>
+                        <a href="#" class="footer-icon-link">
+                            <i class="fab fa-behance fa-sm"></i>
+                        </a>
+                        <a href="#" class="footer-icon-link">
+                            <i class="fa-solid fa-globe fa-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- MAIN AREA END -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

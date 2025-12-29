@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Detail</title>
+    <link rel="icon" href="../images/favicon.png">
+    <!-- Josefin font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <!-- Roboto font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- ICONS -->
+     <link rel="stylesheet" href="../CSS/all.min.css">
+     <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- CSS -->
+     <link rel="stylesheet" href="../CSS/index.css">
+</head>
+<body>
+    <div class="bookmark-button position-fixed z-3">
+        <a href="#banner-op" class="text-decoration-none">
+          <div class="bg-danger rounded-circle d-flex align-items-center justify-content-center " style="width:50px;height: 50px;">
+              <i class="fa-solid fa-arrow-up bg-transparent" style="color: #ffffff;"></i>
+          </div>
+       </a>
+      </div>
+    <div class="modal fade" id="exampleModal" data-bs-theme="dark" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen ">
+          <div class="modal-content">
+            <div class="modal-header justify-content-center  border-0 bg-black" >
+              <button type="button" class="btn-close rounded-circle border border-2 m-0 mt-5 p-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body d-flex justify-content-center align-items-center w-100 bg-black">
+               <form class="form w-100 d-flex justify-content-center"> 
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <input class="bg-transparent border-0 form-control border-bottom border-2 text-secondary fs-1" type="text" placeholder="Searching key.....">
+                        </div>
+                </form>
+            </div>
+          </div>
+        </div>
+    </div>
+    <header class="bg-white fixed-top shadow">
+        <div class="container">
+            <div class="row">
+              <div class="col-12 d-flex flex-wrap">
+                    <div class="col-2">
+                        <a href="#">
+                            <div class="logo py-4">
+                                <img src="../images/logo.png.webp" alt="">
+                            </div>
+                        </a>
+                     </div>
+                    <div class="col-8 d-lg-none"></div>
+                    <nav class=" col-8 d-flex d-none  d-lg-flex justify-content-center align-items-center"> 
+                            <ul class="list-unstyled d-flex  first-font mb-0 pb-0 mx-auto">
+                                <li class="menu-item ">
+                                <a href="/" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Home</a></li>
+                                <li class="menu-item">
+                                    <a href="shop" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Shop</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="/about" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">About</a>
+                                </li>
+                                <li class="menu-item position-relative">
+                                    <a href="#" class="px-4 text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Latest</a>
+                                        <span class="mb-0 position-absolute shadow translate-middle badge rounded-pill primary-bg-color">
+                                            <div class="badge-icon">HOT</div>
+                                            <span class="visually-hidden">unread messages</span>
+                                        </span>
+                                    
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item  first-font" href="/shop">Product List</a></li>
+                                            <li><a class="dropdown-item" href="/about-detail">Product Details</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item position-relative">
+                                    <a href="/blog" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Blog</a>
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item first-font" href="/blog">Blog</a></li>
+                                            <li><a class="dropdown-item" href="/blog-detail">Blog Details</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item position-relative">
+                                    <a href="#" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Pages</a>
+                                        <ul class="dropdown-menu position-absolute border-0 shadow border-top border-3 border-danger" style=" transition: all ease-in-out 0.3s;">
+                                            <li><a class="dropdown-item first-font" href="/login">Login</a></li>
+                                            <li><a class="dropdown-item first-font" href="/cart">Cart</a></li>
+                                            <li><a class="dropdown-item first-font " href="/element">Element</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Confirmation</a></li>
+                                            <li><a class="dropdown-item first-font" href="#">Product Checkout</a></li>
+                                        </ul>
+                                </li>
+                                <li class="px-4 menu-item">
+                                    <a href="./contact" class="text-decoration-none fw-medium py-4 menu-line" style="transition: all ease-in-out 0.3s;">Contact</a>
+                                </li>
+                            </ul>
+                    </nav>
+                    <div class="col-2 d-flex align-items-center justify-content-end gap-4">
+                            <div class="cta1"> 
+                                <i class="fa-solid fa-magnifying-glass menu-line"  data-bs-toggle="modal" data-bs-target="#exampleModal" style="transition:all 0.2s;font-size: 12px;"></i>
+                            </div>
+                            <a href="/login">
+                                <div class="cta1">
+                                    <i class="fa-solid fa-user menu-line " style="transition:all 0.2s;font-size: 12px;"></i>
+                                </div>
+                            </a>
+                            <a href="/cart">
+                                <div class="cta1">
+                                    <i class="fa-solid fa-cart-shopping menu-line" style="transition:all 0.2s;font-size: 12px;"></i>
+                                </div>
+                           </a>
+                    </div>
+              </div>
+            </div>
+            <div class="row d-lg-none">
+                <div class="col-12 d-flex justify-content-start align-items-center fixed-top top">
+                    <div class="mobile-menu w-100 p-2 d-flex flex-wrap justify-content-end" style="background-color: #4c4c4c;">
+                        <p class="d-inline-flex gap-1">
+                            <button class="btn btn-dark " type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                                <span class="first-font fw-bold">MENU</span> <i class="fa-solid fa-bars bg-transparent" style="color: #ffffff;"></i>
+                            </button>
+                          </p>
+                         <div class="col-12">
+                            <div class="collapse " id="collapseExample">
+                                <div class="card border-0 card-body bg-transparent text-white p-0 p-1">
+                                    <ul class="dd-menu list-unstyled">
+                                        <li class="dd-items rounded"><a class="dropdown-item first-font fw-light" href="/">Home</a></li>
+                                        <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/shop">Shop</a></li>
+                                            <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/about">About</a></li>
+                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample">Latest +</a></li>
+                                                    <div class="collapse" id="collapseExample2">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded "><a class="dropdown-item first-font fw-light" href="/shop">Product List</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/about-detail">Product Details</a></li>
+                                                        </div>
+                                                    </div>
+                                            
+                                                    <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#blog-id" role="button" aria-expanded="false" aria-controls="collapseExample">blog +</a></li>
+                                                    <div class="collapse" id="blog-id">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded "><a class="dropdown-item first-font fw-light" href="/blog">Blog</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/blog-detail">Blog Details</a></li>
+                                                        </div>
+                                                    </div>
+                                            
+                                                    <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" data-bs-toggle="collapse" href="#pages-id" role="button" aria-expanded="false" aria-controls="collapseExample">Pages +</a></li>
+                                                    <div class="collapse" id="pages-id">
+                                                        <div class="card card-body bg-transparent border-0">
+                                                            <ul class="dd-menu list-unstyled">
+                                                                <li class="dd-items rounded"><a class="dropdown-item first-font fw-light" href="/login">Login</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="/cart">Cart</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="/element">Element</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="#">Confirmation</a></li>
+                                                                <li class="dd-items rounded pt-2"><a class="dropdown-item first-font  fw-light" href="#">Product Checkout</a></li>
+                                                            </ul>   
+                                                        </div>
+                                                    </div>
+                                        <li class="dd-items rounded pt-2"><a class="dropdown-item first-font fw-light" href="/contact">Contact</a></li>
+                                    </ul>
+                                </div>
+                              </div>
+                         </div>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </header>
+        <main class="pt-80">
+            <div class="banner-2 d-flex align-items-center" id="banner-op" data-bs-spy="scroll">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-12">
+                            <h1 class="banner-heading display-5 first-font fw-bolder pb-4 text-center" style="color: #0b1c39;;">
+                                Blog Details
+                            </h1>
+                        </div>
+                    </div>
+               </div>
+            </div>
+            <section class="blog-detail-area mt-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-lg-8 d-flex flex-wrap justify-content-center">
+                            <div class="card mt-5 border-0">
+                                <img src="../images/single_blog_1.png.webp" class="card-img-top position-relative" alt="blog-1">
+                                <div class="card-body px-0">
+                                    <h5 class="card-title fs-3 mb-2 "><a href="#" class="text-dark text-decoration-none first-font">Second divided from form fish beast made every of seas all gathered us saying he our</a></h5>
+                                    <p class="card-text text-secondary">That dominion stars lights dominion divide years for fourth have don't stars is that he earth it first without heaven in place seed it second morning saying.</p>
+                                    <ul class="list-unstyled d-flex gap-3 mt-1">
+                                        <li class="card-list" >
+                                        <p class="card-list-item m-0">
+                                            <a href="#" class="text-decoration-none second-font blog-card-title"><i class="fa-solid fa-user fa-xs text-secondary"></i> Travel, Lifestyle</a>
+                                        </p>
+                                        </li>
+                                        <li>
+                                            <p class="card-list-item m-0">
+                                                <a href="#" class=" text-decoration-none second-font blog-card-title"><i class="fa-solid fa-comments fa-xs text-secondary"></i> 03 Comments</a>
+                                            </p>
+                                        </li>
+                                    </ul>
+                                </div>
+                           </div>
+                           <p class="second-font text-secondary">
+                            MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower
+                           </p>
+                           <p class="second-font text-secondary mt-2">
+                               MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training. who has the willpower to actually
+                            </p>
+                            <div class="boot-box w-100 p-4 mt-2" style="background: #F3F4F7;">
+                                <div class="boot-item p-4 border-start border-dark border-2 " style="background: white;">
+                                    <p class="fst-italic">
+                                        MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training.
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="second-font text-secondary mt-4">
+                                MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower
+                             </p>
+                            <p class="second-font text-secondary mt-2">
+                                MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training. who has the willpower to actually
+                            </p>
+                            <div class="pegination-img w-100 mt-3 border border-start-0 border-end-0 ">
+                                <div class="row justify-content-between">
+                                    <div class="col-4 d-flex gap-3 py-3">
+                                        <div class="heart">
+                                            <i class="fa-solid fa-heart text-secondary"></i>
+                                        </div>
+                                        <p class="text-secondary second-font ">
+                                            Lily and 4 people like this
+                                        </p>
+                                    </div>
+                                    <div class="col-4 py-3">
+                                            <div class="footer-icons mb-2 d-flex justify-content-end gap-4">
+                                                <a href="#">
+                                                    <i class="fa-brands fa-facebook-f fa-sm para-hover"  style="transform: rotateY(360deg);"></i>
+                                                </a>
+                                                <a href="#">
+                                                    <i class="fa-brands fa-twitter fa-sm para-hover" style="transform: rotateY(360deg);"></i>
+                                                </a>
+                                                <a href="#">
+                                                    <i class="fa-solid fa-globe fa-sm para-hover"  style="transform: rotateY(360deg);"></i>
+                                                </a>
+                                                <a href="#">
+                                                    <i class="fab fa-behance fa-sm para-hover"  style="transform: rotateY(360deg);"></i>
+                                                </a>
+                                            </div>
+                                      </div>
+                                      <div class="pegination-area py-5">
+                                        <div class="row">
+                                            <div class="col-12 col-md-6 col-lg-6 d-flex gap-3 align-items-center">
+                                                <div class="img-pegi">
+                                                    <a href="#" class="img-fluid">
+                                                        <img class="position-relative overflow-hidden pegi-img" src="https://preview.colorlib.com/theme/timezone/assets/img/post/preview.png.webp" alt="peg-1">
+                                                    </a>
+                                                </div>
+                                                <div class="icon position-absolute d-flex">
+                                                    <div class="cover-page w-100" style="transition: all ease-in-out 0.4s;">
+                                                        <a href="#">
+                                                            <span class="mx-4"> 
+                                                                <i class="fa-solid fa-arrow-left bg-transparent" style="color: #ffffff;"></i>
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="peg-detail">
+                                                    <p class="text-secondary m-0 second-font">Prev Post</p>
+                                                <a href="#" class="text-decoration-none  para-hover-2">
+                                                    <h3 class="fs-5 first-font">
+                                                            Space The Final Frontier
+                                                    </h3>
+                                                </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-6 d-flex gap-3 align-items-center justify-content-end position-relative">
+                                                <div class="icon position-absolute end-50 d-flex z-1 overflow-hidden">
+                                                    <div class="cover-page w-100" style="transition: all ease-in-out 0.4s;">
+                                                        <a href="#">
+                                                            <span class="mx-4"> 
+                                                                <i class="fa-solid fa-arrow-right bg-transparent" style="color: #ffffff;"></i>
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="peg-detail">
+                                                    <p class="text-secondary m-0 second-font text-end">Next Post</p>
+                                                <a href="#" class="text-decoration-none  para-hover-2">
+                                                    <h3 class="fs-5 first-font">
+                                                            Telescop 101
+                                                    </h3>
+                                                </a>
+                                                </div>
+                                                <div class="img-pegi">
+                                                    <a href="#" class="img-fluid">
+                                                        <img  class="position-relative overflow-hidden pegi-img" src="https://preview.colorlib.com/theme/timezone/assets/img/post/next.png.webp" alt="peg-1">
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                     </div>
+                                 </div>
+                             </div>
+                            <div class="blog-author my-5 w-100 px-sm-4 px-xl-5" style="background:#FBF9FF">
+                                <div class="col-12 ">
+                                    <div class="card mb-3 border-0 bg-transparent mt-4">
+                                        <div class="row g-0 gap-sm-4 gap-md-0">
+                                        <div class="col-2  d-flex align-items-center ">
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/blog/author.png.webp" class="img rounded-circle" alt="...">
+                                        </div>
+                                        <div class="col">
+                                            <div class="card-body">
+                                        <h5 class="card-title first-font blog-card-title recent-card" style="font-size: 16px;">Harvard milan</h5>
+                                        <p class="card-text"><small class="text-body-secondary" style="font-size: 15px;">Second divided from form fish beast made. Every of seas all gathered use saying you're, he our dominion twon Second divided from</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                             </div>
+                             <div class="coment-area border border-start-0 border-end-0 w-100 py-5">
+                                <h4 class="mt-4 fs-5">
+                                    05 Comments
+                                </h4>
+                                <div class="col-12">
+                                   <div class="card mb-3 border-0 bg-transparent mt-4 ">
+                                        <div class="row g-0">
+                                                <div class="col-2  d-flex align-items-center justify-content-center">
+                                                    <img src="https://preview.colorlib.com/theme/timezone/assets/img/comment/comment_1.png.webp" class="img-fluid rounded-0" alt="...">
+                                                </div>
+                                        <div class="col">
+                                            <div class="card-body p-0 lh-lg">
+                                                <p class="card-text "><small class="text-body-secondary">Multiply sea night grass fourth day sea lesser rule open subdue female fill which them Blessed, give fill lesser bearing multiply sea night grass fourth day sea lesser</small></p>
+                                            </div>
+                                            <div class="reply d-flex align-items-center justify-content-between gap-4 flex-wrap m-0">
+                                                <div class="date d-flex align-items-center justify-content-center gap-3">
+                                                    <h4 class="fs-6 fw-bold m-0 comment-title">
+                                                        Emilly Blunt
+                                                    </h4>
+                                                    <p class="text-secondary m-0 " style="font-size: 14px;">
+                                                        December 4, 2017 at 3:12 pm
+                                                    </p>
+                                                </div>
+                                                <div class="reply-btn">
+                                                    <a href="#" class="blog-card-title text-decoration-none">
+                                                        REPLY
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   </div>
+                                   <div class="card mb-3 border-0 bg-transparent mt-5 ">
+                                    <div class="row g-0">
+                                            <div class="col-2  d-flex align-items-center justify-content-center">
+                                                <img src="https://preview.colorlib.com/theme/timezone/assets/img/comment/comment_2.png.webp" class="img-fluid rounded-0" alt="...">
+                                            </div>
+                                    <div class="col">
+                                        <div class="card-body p-0 lh-lg">
+                                            <p class="card-text "><small class="text-body-secondary">Multiply sea night grass fourth day sea lesser rule open subdue female fill which them Blessed, give fill lesser bearing multiply sea night grass fourth day sea lesser</small></p>
+                                        </div>
+                                        <div class="reply d-flex align-items-center justify-content-between gap-4 flex-wrap m-0">
+                                            <div class="date d-flex align-items-center justify-content-center gap-3">
+                                                <h4 class="fs-6 fw-bold m-0 comment-title">
+                                                    Emilly Blunt
+                                                </h4>
+                                                <p class="text-secondary m-0 " style="font-size: 14px;">
+                                                    December 4, 2017 at 3:12 pm
+                                                </p>
+                                            </div>
+                                            <div class="reply-btn">
+                                                <a href="#" class="blog-card-title text-decoration-none">
+                                                    REPLY
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                   </div>
+                                   <div class="card mb-3 border-0 bg-transparent mt-5 ">
+                                    <div class="row g-0">
+                                            <div class="col-2  d-flex align-items-center justify-content-center">
+                                                <img src="https://preview.colorlib.com/theme/timezone/assets/img/comment/comment_3.png.webp" class="img-fluid rounded-0" alt="...">
+                                            </div>
+                                    <div class="col">
+                                        <div class="card-body p-0 lh-lg">
+                                            <p class="card-text "><small class="text-body-secondary">Multiply sea night grass fourth day sea lesser rule open subdue female fill which them Blessed, give fill lesser bearing multiply sea night grass fourth day sea lesser</small></p>
+                                        </div>
+                                        <div class="reply d-flex align-items-center justify-content-between gap-4 flex-wrap m-0">
+                                            <div class="date d-flex align-items-center justify-content-center gap-3">
+                                                <h4 class="fs-6 fw-bold m-0 comment-title">
+                                                    Emilly Blunt
+                                                </h4>
+                                                <p class="text-secondary m-0 " style="font-size: 14px;">
+                                                    December 4, 2017 at 3:12 pm
+                                                </p>
+                                            </div>
+                                            <div class="reply-btn">
+                                                <a href="#" class="blog-card-title text-decoration-none">
+                                                    REPLY
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                   </div>
+                             </div>
+                          </div>
+                          <div class="reply-form w-100 my-5">
+                            <h3 class="fs-5 first-font mb-5">
+                                Leave a reply
+                            </h3>
+                            <form>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <textarea style=" height:200px" row="9" cols="30" class="form-control fw-lighter rounded-0" name="comment" id="comment" placeholder="Write Comment"></textarea>
+                                    </div>
+                                    <div class="col-sm-6 mt-4">
+                                        <input class="form-control rounded-0 fw-lighter" type="text" name="name" placeholder="Name">
+                                    </div>
+                                    <div class="col-sm-6 mt-4">
+                                        <input class="form-control rounded-0 fw-lighter" type="email" name="email" placeholder="Email">
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <input class="form-control rounded-0 fw-lighter" type="taxt" name="website" placeholder="Website">
+                                    </div>
+                                    <div class="col-8 col-xl-6 mt-5">
+                                        <button class="search-button btn btn-outline-danger w-100 rounded-0 first-font py-2" style="border: #FF2020 2px solid; transition: all ease-in-out 0.3s;letter-spacing: 5px;">
+                                            SEND MASSAGE
+                                      </button>
+                                    </div>
+                                </div>
+                            </form>
+                          </div>
+                        </div> 
+                        <div class="col-12 col-lg-4 my-5">
+                            <div class="search-keyword w-100 py-5 px-4" style=" background: rgb(251, 249, 255);">
+                                <div class="input-group mb-3">
+                                    <input type="text" class="form-control rounded-0 py-2 fs-6" placeholder="Search Keyword" aria-label="Recipient's username" aria-describedby="button-addon2">
+                                    <button style=" background: rgb(255, 32, 32);" class="btn btn-outline-danger rounded-0 text-white" type="button" id="button-addon2"><a href="#"><i class="bg-transparent fa-solid fa-magnifying-glass" style="color: #ffffff;"></i></a></button>
+                                  </div>
+                                  <button class="search-button btn btn-outline-danger w-100 rounded-0 first-font py-2" style="border: #FF2020 2px solid; transition: all ease-in-out 0.3s;letter-spacing: 5px;">
+                                        SEARCH
+                                  </button>
+                            </div>
+                            <div class="category-section my-5 px-4 w-100 " style="background: rgb(251, 249, 255);">
+                                <table class="table ">
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 first-font fs-5">Category</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 second-font blog-card-title">Resaurant food (37)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 second-font blog-card-title">Travel news (10)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 second-font blog-card-title">Modern technology (03)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 second-font blog-card-title">Product (11)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 second-font blog-card-title">Inspiration 21</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="bg-transparent py-4 px-0 border-0 second-font blog-card-title">Health Care (21)09</td>
+                                    </tr>
+                                  </table>
+                                </table>
+                            </div>
+                            <div class="recent-post w-100 px-4 py-2 " style="background: rgb(251, 249, 255);">
+                                <table class="table">
+                                    <tr>
+                                        <td class="bg-transparent py-3 px-0 first-font fs-5">Recent Post</td>
+                                    </tr>
+                                </table>
+                                    <div class="card mb-3 border-0 bg-transparent mt-4" style="max-width: 540px;">
+                                        <div class="row g-0">
+                                        <div class="col-3 d-flex align-items-center">
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_1.png.webp" class="img-fluid rounded-0" alt="...">
+                                        </div>
+                                        <div class="col">
+                                            <div class="card-body ">
+                                          <h5 class="card-title first-font blog-card-title recent-card">From life was you fish...</h5>
+                                          <p class="card-text"><small class="text-body-secondary">January 12, 2019</small></p>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="card mb-3 border-0 bg-transparent mt-4" style="max-width: 540px;">
+                                    <div class="row g-0">
+                                    <div class="col-3  d-flex align-items-center">
+                                        <img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_2.png.webp" class="img-fluid rounded-0" alt="...">
+                                    </div>
+                                    <div class="col">
+                                        <div class="card-body ">
+                                      <h5 class="card-title first-font blog-card-title recent-card">The Amazing Hubble</h5>
+                                      <p class="card-text"><small class="text-body-secondary">02 Hours ago</small></p>
+                                        </div>
+                                    </div>
+                                   </div>
+                                </div>
+                                    <div class="card mb-3 border-0 bg-transparent mt-4" style="max-width: 540px;">
+                                        <div class="row g-0">
+                                        <div class="col-3  d-flex align-items-center">
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_4.png.webp" class="img-fluid rounded-0" alt="...">
+                                        </div>
+                                        <div class="col">
+                                            <div class="card-body ">
+                                        <h5 class="card-title first-font blog-card-title recent-card">Asteroids telescope</h5>
+                                        <p class="card-text"><small class="text-body-secondary">01 Hours ago</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                    <div class="card mb-3 border-0 bg-transparent mt-4" style="max-width: 540px;">
+                                        <div class="row g-0">
+                                        <div class="col-3  d-flex align-items-center">
+                                            <img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_3.png.webp" class="img-fluid rounded-0" alt="...">
+                                        </div>
+                                        <div class="col">
+                                            <div class="card-body ">
+                                        <h5 class="card-title first-font blog-card-title recent-card">Astronomy Or Astrology</h5>
+                                        <p class="card-text"><small class="text-body-secondary">03 Hours ago</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                            </div>
+                            <div class="tag-clouds w-100 px-4 py-2 my-5 " style="background: rgb(251, 249, 255);">
+                                <table class="table">
+                                    <tr>
+                                        <td class="bg-transparent py-3 first-font fs-5 px-0">Tag Clouds</td>
+                                    </tr>
+                                </table>
+                                <ul class="list-unstyled d-flex flex-wrap  gap-2">
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3 ">project</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">love</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">technology</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">travel</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">restaurant</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">life style</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">design</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="btn cloud-btn btn-outline-danger first-font rounded-0 fw-light px-3">illustration</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="feed-insta w-100 px-4 py-2 my-5" style="background: rgb(251, 249, 255);">
+                                <table class="table">
+                                    <tr>
+                                        <td class="bg-transparent py-3 first-font fs-5 px-0">Instagram Feeds</td>
+                                    </tr>
+                                </table>
+                                <ul class="list-unstyled d-flex flex-wrap gap-3 justify-content-center">
+                                    <li class=""><a href="#"><img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_5.png.webp" alt="img-1"></a></li>
+                                    <li class=""><a href="#"><img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_6.png.webp" alt="img-1"></a></li>
+                                    <li class=""><a href="#"><img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_7.png.webp" alt="img-1"></a></li>
+                                    <li class=""><a href="#"><img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_8.png.webp" alt="img-1"></a></li>
+                                    <li class=""><a href="#"><img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_9.png.webp" alt="img-1"></a></li>
+                                    <li class=""><a href="#"><img src="https://preview.colorlib.com/theme/timezone/assets/img/post/post_10.png.webp" alt="img-1"></a></li>
+    
+                                </ul>
+                            </div>
+                            <div class="feed-insta w-100 px-4 py-2 my-5" style="background: rgb(251, 249, 255);">
+                                <table class="table">
+                                    <tr>
+                                        <td class="bg-transparent py-3 first-font fs-5 px-0">Newsletter</td>
+                                    </tr>
+                                </table>
+                                <div class="search-keyword w-100 py-5 px-4" style=" background: rgb(251, 249, 255);">
+                                    <div class="input-group mb-3">
+                                        <input type="email" class="form-control rounded-0 py-2 fs-6" placeholder="Enter email" aria-label="Recipient's username" aria-describedby="button-addon2">
+                                      </div>
+                                      <button class="search-button btn btn-outline-danger w-100 rounded-0 first-font py-2" style="border: #FF2020 2px solid; transition: all ease-in-out 0.3s;letter-spacing: 5px;">
+                                            SUBSCRIBE
+                                      </button>
+                                </div>
+                            </div>   
+                       </div>
+                </div>
+             </div> 
+            </section>
+        </main>
+        <footer class="py-85">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-7 col-md-5 col-lg-3 col-xl-3 pt-3">
+                        <div class="logo mb-5">
+                            <img src="../images/logo.png.webp" alt="">
+                        </div>
+                        <div class="para pt-1">
+                            <p class="second-font mb-5 text-secondary fw-thin">
+                                Asorem ipsum adipolor sdit amet, consectetur adipisicing elitcf sed do eiusmod tem.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-5 col-md-4 col-lg-3 col-xl-3 pt-3">
+                        <div class="title mb-5">
+                            <h4 class="second-font m-0">Quick Links</h4>
+                        </div>
+                        <div class="links ">
+                            <ul class="list-unstyled">
+                                <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">About</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Offers & Discounts</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Get Coupon</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-3 col-xl-3 pt-3">
+                        <div class="title mb-5">
+                            <h4 class="second-font m-0">New Products</h4>
+                        </div>
+                        <div class="links ">
+                            <ul class="list-unstyled">
+                                <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Woman Cloth</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Fashion Accessories</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Man Accessories</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Rubber made Toys</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-3 col-xl-3 pt-3">
+                        <div class="title mb-5">
+                            <h4 class="second-font m-0">Support</h4>
+                        </div>
+                        <div class="links ">
+                            <ul class="list-unstyled">
+                                <li class=""><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Frequently Asked Questions</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Terms & Conditions</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Privacy Policy</a></li>
+                                <li class="pt-3"><a href="#" class="text-decoration-none menu-link fw-light" style="transition: all ease-in-out 0.3s;">Report a Payment Issue</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center pt-4">
+                    <div class="col-12 col-md-7 col-lg-7 col-xl-7 ">
+                        <p class="text-secondary pt-5 second-font">
+                            Copyright ©2025 All rights reserved | This WebSite Is created By Dhaval | <i class="fa-sharp fa-solid fa-heart" style="color: #ff003c;"></i> By <span ><a href="#" style="color: #FF2020;" class="second-font text-decoration-none">Gohil Keyur</a></span>
+                        </p>
+                    </div>
+                    <div class="col-12 col-sm-4 col-md-3 col-lg-5 col-xl-5 ">
+                        <div class="footer-icons pt-5 mb-2 d-flex justify-content-end gap-4">
+                            <a href="#" class="footer-icon-link">
+                                <i class="fa-brands fa-twitter fa-sm "></i>
+                            </a>
+                            <a href="#" class="footer-icon-link">
+                                <i class="fa-brands fa-facebook-f fa-sm"></i>
+                            </a>
+                            <a href="#" class="footer-icon-link">
+                                <i class="fab fa-behance fa-sm"></i>
+                            </a>
+                            <a href="#" class="footer-icon-link">
+                                <i class="fa-solid fa-globe fa-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>        
